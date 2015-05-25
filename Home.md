@@ -1,7 +1,8 @@
-TriENGINE Wiki.
-
 TriENGINEの各種情報をまとめたWiki
 
-[[ランディングサイト>http://tri-engine.aquariuscode.com]]
+公式ランディングページ
+[TriENGINE Web Site](tri-engine.aquariuscode.com)
+
+
 
 [[ライセンス]]
