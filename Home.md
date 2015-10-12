@@ -4,5 +4,9 @@ TriENGINEの各種情報をまとめたWiki
 * [[License]]...利用許諾について
 * [[Overview]]...TriENGINEとは何か。まずはここから
 * [[StarterGuide]]...実際にはじめてみる
-* チュートリアル...準備中
+* [[Tutorial]]...チュートリアル。準備中
 
+TriENGINE開発者向け情報
+
+* [[Policy]]...TriENGINEの設計思想。開発時の判断基準。
+* [[Coding style]]...コーディングルール。準備中
