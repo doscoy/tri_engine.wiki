@@ -6,7 +6,7 @@ TriENGINEの各種情報をまとめたWiki
 * [[StarterGuide]]...実際にはじめてみる
 * [[Tutorial]]...チュートリアル。準備中
 
-TriENGINE開発者向け情報
+TriENGINEコミッタ向け情報
 
 * [[Policy]]...TriENGINEの設計思想。開発時の判断基準。
 * [[Coding style]]...コーディングルール。準備中
